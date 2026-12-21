@@ -1,0 +1,18 @@
+name: Auto Key
+version: "1.0.0"
+slug: auto_key
+description: Existing Arduino electric lock bridge for Home Assistant
+url: https://github.com/syun100000/Auto_key/tree/main/auto_key
+arch:
+  - amd64
+  - aarch64
+init: true
+hassio_api: true
+services:
+  - mqtt:need
+options:
+  device_url: http://192.168.1.19
+  poll_seconds: 10
+schema:
+  device_url: url
+  poll_seconds: int(5,300)
